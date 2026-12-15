@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001658-blue)](https://doi.org/10.82901/nemar.nm001658)
+
 # Optimizing parameters for using the parallel auditory brainstem response (pABR) to quickly estimate hearing thresholds
 
 Raw two-channel EEG from all 20 participants in the pABR stimulation-rate experiment, with 20 continuous BrainVision recordings and source event timing. The separate behavioral experiment is excluded; the source paper explicitly describes different cohorts, and no cross-cohort identity link is made.
