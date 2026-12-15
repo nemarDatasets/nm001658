@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Melissa Polonenko": {},
+    "Ross Maddox": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.1c59zw3vm",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1097/AUD.0000000000001128",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001658",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001658",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Optimizing parameters for using the parallel auditory brainstem response (pABR) to quickly estimate hearing thresholds",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "10.88 GB (21 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw two-channel EEG recordings from 20 participants in the stimulation-rate experiment of a study on using the parallel auditory brainstem response (pABR) to quickly estimate hearing thresholds. Participants passively listened to pABR tone-pip stimuli at six rates (20-120 Hz) and two intensity levels (51 and 81 dB peak-equivalent SPL). The data are continuous BrainVision recordings at 10 kHz with accompanying event timing tables, converted to BIDS from the original Dryad deposit.",
+  "methods_description": "Differential two-channel EEG (FCz referenced to left/right earlobes, FPz ground) was recorded at 10,000 Hz with a 0.1 Hz acquisition high-pass. Participants passively listened to interleaved pABR stimuli at six tone-pip rates and two intensities. Event onset timing corrects for insert-earphone tubing delay. No filtering, resampling, or epoching was applied to the released data.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory brainstem response"
+    },
+    {
+      "term": "parallel ABR"
+    },
+    {
+      "term": "hearing threshold"
+    },
+    {
+      "term": "stimulation rate"
+    },
+    {
+      "term": "Evoked Potentials, Auditory, Brain Stem",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016057"
+    }
+  ],
+  "source_hash": "fd8f35a2f9a9b868131c2383b8d845308e1661748ba9ee38b83012a87bf0a207"
+}
