@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Optimizing parameters for using the parallel auditory brainstem response (pABR) to quickly estimate hearing thresholds",
-  "description": "Raw two-channel EEG from 20 participants in a parallel auditory brainstem response (pABR) experiment testing how stimulation rate affects the speed of estimating hearing thresholds. Participants listened passively to tone-pip stimuli at six rates (20-120 Hz) and two intensity levels (51 and 81 dB peak-equivalent SPL). The dataset provides BrainVision recordings sampled at 10 kHz with event timing tables, converted to BIDS from a Dryad deposit.",
-  "methods_description": "Differential two-channel EEG (FCz to left/right earlobes, FPz ground) was recorded at 10,000 Hz with a 0.1 Hz acquisition high-pass. Participants passively listened to interleaved pABR tone-pip stimuli at six rates and two intensities delivered through insert earphones. Event onset timing was corrected for the earphone tubing delay. No filtering, resampling or epoching was applied to the released data.",
+  "description": "Raw two-channel EEG recordings from 20 participants listening passively to parallel auditory brainstem response (pABR) stimuli. Stimuli were tone pips presented at six rates (20-120 Hz) and two intensity levels (51 and 81 dB peak-equivalent SPL). The dataset supports optimizing pABR parameters for quickly estimating hearing thresholds, and includes continuous BrainVision recordings with event timing.",
+  "methods_description": "Differential two-channel EEG (FCz referenced to left/right earlobes, FPz ground) was acquired at 10,000 Hz with a 0.1 Hz acquisition high-pass. Participants passively listened to interleaved pABR tone-pip stimuli at six rates and two intensities via insert earphones. Event timing is corrected for the earphone tubing delay. No filtering, resampling or epoching was applied to the deposited data.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -69,7 +69,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "75dd5ce2135afdc7f38c8ccdc28ea3f711dfee73aa38ed52ca13ae9b6e7a5f64"
+  "source_hash": "51a231f037693c1b15a371b96573c77fe174fb6255b09ed723b96897e08fb00d"
 }
