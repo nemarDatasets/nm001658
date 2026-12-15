@@ -1,0 +1,3 @@
+# Source BrainVision markers
+
+These tables preserve every marker from the upstream BrainVision marker files after removing calendar timestamps. marker_index is the original Mk index; marker_type and description retain the source type and text; position is the one-based sample position, size is the source sample count, and channel is the source channel index (0 means all channels). Blank descriptions are represented as n/a. Sampling rate is 10000 Hz. No marker codes or timings are inferred. The compact BrainVision .vmrk files retain New Segment boundaries, and the main BIDS event tables retain the original decoded stimulus metadata. These tables supply the complete low-level trigger stream.

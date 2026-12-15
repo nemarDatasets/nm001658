@@ -1,0 +1,25 @@
+{
+  "Name": "Optimizing parameters for using the parallel auditory brainstem response (pABR) to quickly estimate hearing thresholds",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Melissa Polonenko",
+    "Ross Maddox"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5061/dryad.1c59zw3vm",
+      "URL": "https://datadryad.org/api/v2/versions/140525",
+      "Version": "5"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5061/dryad.1c59zw3vm",
+    "https://doi.org/10.1097/AUD.0000000000001128"
+  ],
+  "EthicsApprovals": [
+    "All subjects gave informed consent before participating in the experiments, which were done under protocols approved by the University of Rochester Institutional Review Board (#3866)."
+  ]
+}

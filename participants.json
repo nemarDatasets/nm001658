@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "Participant label from the upstream EEG cohort; behavioral-cohort identities are not linked"
+  }
+}

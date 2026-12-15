@@ -1,0 +1,4 @@
+1.0.0  2026-12-15
+  - Curate the complete 20-participant EEG cohort from 10.5061/dryad.1c59zw3vm, version 5 (140525).
+  - Preserve source binary samples and events; remove marker dates and header comments; omit behavioral and auxiliary material.
+  - Preserve all low-level markers in readable TSV tables; compact BrainVision marker files retain segment boundaries.

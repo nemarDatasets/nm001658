@@ -1,0 +1,21 @@
+{
+  "TaskName": "rates",
+  "Manufacturer": "BrainProducts",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 10000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 7251.65,
+  "RecordingType": "continuous",
+  "EEGReference": "Differential FCz-to-earlobe acquisition (source channels A1 and A2); original polarity retained, including the first-recording inversion documented by the source",
+  "EEGGround": "placed on Fpz",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 2,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Subjects passively listened to 600 x 1s trials each of pABR stimuli (0.5, 1, 2, 4, 8 kHz tone pips to each ear) at intensitis of [51 81] dB and stimulation rates of [ 20  40  60  80 100 120] Hz.They were reclined in a darkened sound booth. Subjects were encouraged to rest or sleep and did not have to pay attention to the audio.",
+  "ManufacturersModelName": "actiCHamp with EP-PreAmp",
+  "SoftwareVersions": "PyCorder V1.0.9"
+}

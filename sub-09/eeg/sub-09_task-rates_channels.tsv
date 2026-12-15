@@ -1,0 +1,3 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status
+A1	EEG	µV	n/a	n/a	ElectroEncephaloGram	10000.0	good
+A2	EEG	µV	n/a	n/a	ElectroEncephaloGram	10000.0	good

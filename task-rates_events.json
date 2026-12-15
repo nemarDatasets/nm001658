@@ -1,0 +1,33 @@
+{
+  "onset": {
+    "Description": "Onset of the audio event.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the audio event.",
+    "Units": "s"
+  },
+  "value": {
+    "Description": "Which run was heard by the subject in this trial (rate-intensity combo)."
+  },
+  "sample": {
+    "Description": "The sample within the EEG data at which an event occurred."
+  },
+  "rate": {
+    "Description": "Tone-pip presentation rate per frequency and ear",
+    "Units": "Hz"
+  },
+  "intensity": {
+    "Description": "Stimulus level in dB peak-equivalent SPL, as documented in the associated paper",
+    "Units": "dB"
+  },
+  "token": {
+    "Description": "Source pABR stimulus token index, retained from the upstream event table"
+  },
+  "trial": {
+    "Description": "Source trial index for the rate-intensity condition"
+  },
+  "EEG_trigger": {
+    "Description": "Source EEG annotation trigger value for audio onset"
+  }
+}
